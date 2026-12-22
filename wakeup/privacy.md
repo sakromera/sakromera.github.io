@@ -4,6 +4,6 @@ The WakeUp app does not collect, store, or transmit personal data. It does not r
 
 This support website is separate from the app. It is hosted by GitHub Pages, which logs visitors' IP addresses for security. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-If you contact support, the information you choose to provide is used to respond to your request. Please do not send passwords or other sensitive information.
+If you request support through the public GitHub issue tracker, anything you post is publicly visible and subject to the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Please do not post passwords or other personal or sensitive information.
 
 [WakeUp Support](./)

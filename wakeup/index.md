@@ -6,6 +6,6 @@ Open WakeUp and click the sun icon in the menu bar. **Keep screen on** is enable
 
 WakeUp does not override closing your MacBook lid, choosing Sleep, or macOS battery and thermal protections.
 
-If WakeUp does not behave as expected, open an issue on the [Support Tracker](https://github.com/sakromera/sakromera.github.io/issues) and include "WakeUp" in the title along with your macOS version, whether an external display is connected, and whether your Mac is on battery. Do not share passwords or other sensitive information when requesting support.
+If WakeUp does not behave as expected, open an issue on the [public GitHub Support Tracker](https://github.com/sakromera/sakromera.github.io/issues) (requires a GitHub account; posts are publicly visible) and include "WakeUp" in the title along with your macOS version, whether an external display is connected, and whether your Mac is on battery. Do not post personal, private, or sensitive information on the public tracker.
 
 [WakeUp Privacy Policy](privacy.html)
